@@ -20,19 +20,7 @@ import AdminSurveys from "./pages/AdminSurveys";
 import Profile from "./pages/Profile";
 import useAuth from "./hooks/useAuth";
 
-const Placeholder = ({
-  title,
-}: {
-  title: string;
-}) => {
-  return (
-    <div className="rounded-2xl bg-white p-6 shadow-sm sm:p-8">
-      <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
-        {title}
-      </h1>
-    </div>
-  );
-};
+
 
 const AppContent = () => {
   useAuth();
